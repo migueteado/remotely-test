@@ -1,4 +1,4 @@
-# Remotely Network — CoderByte Take-Home Assessment
+# Remotely — CoderByte Take-Home Assessment
 
 This repository contains the solutions I submitted for the CoderByte coding assessment as part of the hiring process at Remotely. The assessment covered three challenges across different areas: algorithms, SQL, and React.
 
